@@ -1,21 +1,18 @@
 const mongoose = require('mongoose');
 
+const uri = "mongodb+srv://Sharee123:yBlBHGAgeBukutPR@shareeapi.gdofqlb.mongodb.net/ShareeAPI?retryWrites=true&w=majority&appName=ShareeAPI";
 
-const uri = "mongodb+srv://mohdsaif9170613062:lDc3koxjnjji47zN@saif-products.d9mqjhk.mongodb.net/saif-products?retryWrites=true&w=majority&appName=saif-products";
-
-const connectDB = () => {
-    // console.log("connect db")
-    return mongoose.connect(uri, {
+const connectDB = async () => {
+    try {
+      await mongoose.connect(uri, {
         useNewUrlParser: true,
-        useUnifideTopology: true,
-    });
-};
+        useUnifiedTopology: true,
+      });
+      console.log('MongoDB connected');
+    } catch (err) {
+      console.error(err.message);
+      process.exit(1);
+    }
+  };
 
 module.exports = connectDB;
-
-
-
-// lDc3koxjnjji47zN          passwod
-
-
-// mongodb+srv://mohdsaif9170613062:<password>@saif-products.d9mqjhk.mongodb.net/?retryWrites=true&w=majority&appName=saif-products
