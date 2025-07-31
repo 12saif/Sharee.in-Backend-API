@@ -1,0 +1,222 @@
+[
+  {
+    "name": "Dark Pink Banaras Silk Saree",
+    "image": "https://cdn.sareeka.com/image/cache/data2018/banarasi-silk-traditional-saree-83465-1000x1375.jpg",
+    "price": 1500,
+    "description": "A beautiful dark pink Banaras silk saree with intricate golden zari work, perfect for festive occasions.",
+    "category": "Sarees",
+    "rating": 4.8,
+    "reviews": 120,
+    "featured": true,
+    "brand": "Banaras Silk"
+  },
+  {
+    "name": "Light Blue Chiffon Saree",
+    "image": "https://cdn.sareeka.com/image/cache/data2020/red-embroidered-silk-traditional-saree-153184-1000x1375.jpg",
+    "price": 1200,
+    "description": "A light blue chiffon saree with delicate floral prints, ideal for casual outings.",
+    "category": "Sarees",
+    "rating": 4.5,
+    "reviews": 85,
+    "featured": true,
+    "brand": "Chiffon Elegance"
+  },
+  {
+    "name": "Emerald Green Kanjeevaram Saree",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.cPYy9GSIfZ4iJKbTUSzBgAHaK7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 2200,
+    "description": "A stunning emerald green Kanjeevaram silk saree with traditional temple borders.",
+    "category": "Sarees",
+    "rating": 4.7,
+    "reviews": 98,
+    "featured": true,
+    "brand": "Kanjeevaram Couture"
+  },
+  {
+    "name": "Yellow Georgette Saree",
+    "image": "https://i0.wp.com/sareeing.com/wp-content/uploads/2023/01/orange-banarasi-saree-pooja-hegde-brother-wedding-13-1.webp?resize=821%2C1024&ssl=1",
+    "price": 950,
+    "description": "A bright yellow georgette saree with sequin embellishments, perfect for day events.",
+    "category": "Sarees",
+    "rating": 4.3,
+    "reviews": 60,
+    "featured": false,
+    "brand": "Georgette Grace"
+  },
+  {
+    "name": "Red Bridal Silk Saree",
+    "image": "https://tse4.mm.bing.net/th/id/OIP.SJ1L2AdeXr79AAT6lkNAngHaKL?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 3000,
+    "description": "Rich red silk bridal saree with heavy zari work for your special day.",
+    "category": "Sarees",
+    "rating": 4.9,
+    "reviews": 210,
+    "featured": true,
+    "brand": "Silken Vows"
+  },
+  {
+    "name": "Peach Net Saree",
+    "image": "https://tse1.explicit.bing.net/th/id/OIP.JixK67pK7Dq8SqtfEv1qUwHaLH?r=0&w=1000&h=1500&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 1600,
+    "description": "Delicate peach net saree with embroidered border, lightweight and stylish.",
+    "category": "Sarees",
+    "rating": 4.2,
+    "reviews": 40,
+    "featured": false,
+    "brand": "Net Delights"
+  },
+  {
+    "name": "Black Velvet Party Saree",
+    "image": "https://www.urbanwomania.com/wp-content/uploads/2023/07/Magenta-Pink-Banarasi-Saree.webp",
+    "price": 2400,
+    "description": "Bold black velvet saree ideal for evening parties and receptions.",
+    "category": "Sarees",
+    "rating": 4.6,
+    "reviews": 110,
+    "featured": true,
+    "brand": "Velvet Vogue"
+  },
+  {
+    "name": "Sky Blue Linen Saree",
+    "image": "https://www.karagiri.com/cdn/shop/products/banarasi-saree-spring-green-banarasi-saree-silk-saree-online-32074840375489.jpg?v=1651279081",
+    "price": 1100,
+    "description": "Simple and breathable sky blue linen saree, ideal for summer days.",
+    "category": "Sarees",
+    "rating": 4.1,
+    "reviews": 50,
+    "featured": false,
+    "brand": "Linen Loom"
+  },
+  {
+    "name": "Magenta Embroidered Net Saree",
+    "image": "https://assets.myntassets.com/h_200,w_200,c_fill,g_auto/h_1440,q_100,w_1080/v1/assets/images/27662394/2024/2/17/592947bd-9c3e-416a-8791-6bd19a29cf971708179533606BlueDolaSilkSareeWithUnstitchedBlousePiece1.jpg",
+    "price": 1800,
+    "description": "Magenta net saree with detailed embroidery and shimmer, great for weddings.",
+    "category": "Sarees",
+    "rating": 4.4,
+    "reviews": 95,
+    "featured": true,
+    "brand": "Net Nirvana"
+  },
+  {
+    "name": "Turquoise Silk Saree",
+    "image": "https://cdn.sareeka.com/image/cache/data2017/turquoise-silk-saree-77087-1000x1375.jpg",
+    "price": 1700,
+    "description": "Elegant turquoise silk saree with contrast border, timeless style.",
+    "category": "Sarees",
+    "rating": 4.5,
+    "reviews": 75,
+    "featured": false,
+    "brand": "Silk Sutra"
+  },
+  {
+    "name": "Beige Cotton Handloom Saree",
+    "image": "https://cdn.shopify.com/s/files/1/1760/4649/products/banarasi-saree-pewter-grey-banarasi-saree-silk-saree-online-32715279564993_450x@2x.jpg?v=1658990097",
+    "price": 850,
+    "description": "Comfortable beige cotton handloom saree with minimal design.",
+    "category": "Sarees",
+    "rating": 4.0,
+    "reviews": 33,
+    "featured": false,
+    "brand": "Cotton Crafters"
+  },
+  {
+    "name": "Navy Blue Banarasi Saree",
+    "image": "https://cdn.shopify.com/s/files/1/1760/4649/products/banarasi-saree-dark-gray-banarasi-saree-silk-saree-online-32301220331713_450x.jpg?v=1651924395",
+    "price": 2000,
+    "description": "Navy blue Banarasi saree with rich zari motifs and traditional pallu.",
+    "category": "Sarees",
+    "rating": 4.7,
+    "reviews": 105,
+    "featured": true,
+    "brand": "Banaras Silk"
+  },
+  {
+    "name": "Pastel Pink Silk Saree",
+    "image": "https://cdn.sareeka.com/image/cache/data2021/pink-silk-woven-saree-181600-1000x1375.jpg",
+    "price": 1950,
+    "description": "Pastel pink silk saree with golden motifs, subtle yet festive.",
+    "category": "Sarees",
+    "rating": 4.6,
+    "reviews": 66,
+    "featured": false,
+    "brand": "Silk Elegance"
+  },
+  {
+    "name": "Green Printed Art Silk Saree",
+    "image": "https://tse1.mm.bing.net/th/id/OIP.xCUgqCqLcAvYDYAgUgYUTQHaLH?r=0&w=1000&h=1500&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 1050,
+    "description": "Printed green art silk saree with contrast pallu, lightweight option.",
+    "category": "Sarees",
+    "rating": 4.3,
+    "reviews": 70,
+    "featured": false,
+    "brand": "Print Paradise"
+  },
+  {
+    "name": "White and Gold Kerala Saree",
+    "image": "https://www.karagiri.com/cdn/shop/products/SIYA-19005_3.jpg?v=1673525735",
+    "price": 1150,
+    "description": "Traditional white and gold Kerala saree with authentic handwoven finish.",
+    "category": "Sarees",
+    "rating": 4.5,
+    "reviews": 90,
+    "featured": true,
+    "brand": "Kerala Looms"
+  },
+  {
+    "name": "Orange Half and Half Saree",
+    "image": "https://cdn.sareeka.com/image/cache/data2018/orange-half-and-half-saree-93126-1000x1375.jpg",
+    "price": 1300,
+    "description": "Orange half georgette and half net saree for a modern ethnic look.",
+    "category": "Sarees",
+    "rating": 4.2,
+    "reviews": 58,
+    "featured": false,
+    "brand": "Fusion Drapes"
+  },
+  {
+    "name": "Lavender Designer Saree",
+    "image": "https://tse1.mm.bing.net/th/id/OIP.EbQG06TB3aG3cHAcYPU_9gHaLH?r=0&w=800&h=1200&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 2500,
+    "description": "Designer lavender saree with stylish blouse and heavy embroidery.",
+    "category": "Sarees",
+    "rating": 4.8,
+    "reviews": 140,
+    "featured": true,
+    "brand": "Designer Dreams"
+  },
+  {
+    "name": "Teal Bhagalpuri Saree",
+    "image": "https://tse4.mm.bing.net/th/id/OIP.0ch22LGyVOQ_BwKnDgNPDgHaLH?r=0&w=800&h=1200&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "price": 1450,
+    "description": "Teal Bhagalpuri silk saree with subtle prints and soft texture.",
+    "category": "Sarees",
+    "rating": 4.4,
+    "reviews": 45,
+    "featured": false,
+    "brand": "Bhagalpuri Blend"
+  },
+  {
+    "name": "Coral Net Wedding Saree",
+    "image": "https://cdn.sareeka.com/image/cache/data2020/coral-net-wedding-saree-146105-1000x1375.jpg",
+    "price": 2700,
+    "description": "Heavy coral net saree ideal for weddings and receptions.",
+    "category": "Sarees",
+    "rating": 4.9,
+    "reviews": 160,
+    "featured": true,
+    "brand": "Wedding Weaves"
+  },
+  {
+    "name": "Grey Soft Silk Saree",
+    "image": "https://www.urbanwomania.com/wp-content/uploads/2022/11/Mustard-Yellow-Banarasi-Saree.jpg",
+    "price": 1900,
+    "description": "Elegant grey soft silk saree with embroidered border and contrast blouse.",
+    "category": "Sarees",
+    "rating": 4.6,
+    "reviews": 88,
+    "featured": true,
+    "brand": "Silk Serenity"
+  }
+]
